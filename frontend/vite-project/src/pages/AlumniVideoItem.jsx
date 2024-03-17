@@ -1,3 +1,4 @@
+import { useNavigate } from 'react-router-dom';
 const AlumniVideoItem = ({ alumni }) => {
     
     const fullName = `${alumni.firstName} ${alumni.lastName}`;
@@ -5,8 +6,14 @@ const AlumniVideoItem = ({ alumni }) => {
     const jobTitle = alumni.currentJob;
     const educationInstitute = alumni.educationInstitute;
 
+    const navigate = useNavigate();
+
+    const handleAlumniClick = () => {
+        navigate('/alumni/' + alumni.id, { state: { alumni } });
+    };
+
     return (
-        <div className="max-w-sm rounded shadow-lg bg-white overflow-auto ">
+        <div className="w-100 h-100 rounded shadow-lg bg-white overflow-auto " onClick={handleAlumniClick}>
             <div className="video-wrapper relative overflow-auto">
                 <video className="w-full h-full object-cover" controls>
                     <source src={alumni.videoUrl} type="video/mp4" />

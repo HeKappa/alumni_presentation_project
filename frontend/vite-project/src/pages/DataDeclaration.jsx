@@ -50,7 +50,7 @@ const DataDeclaration = () => {
 
     return (
         <div className="flex justify-center items-center min-h-screen ">
-            <form className="bg-white shadow-md rounded px-8 pt-6 pb-8 mb-4 " onSubmit={handleSubmit}>
+            <form className=" bottom-0 mb-4 bg-white shadow-md rounded px-8 pb-8 " onSubmit={handleSubmit}>
                 <h1 className="text-xl text-gray-700 font-bold text-center mb-6">Data Declaration</h1>
                 <div className="mb-4">
                     <p>Please answer the following questions about yourself.</p>

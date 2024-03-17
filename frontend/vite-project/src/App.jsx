@@ -8,6 +8,7 @@ import CardRepresentation from './pages/CardRepresentation';
 import BlogRepresentation from './pages/BlogRepresentation';
 import VideoRepresentation from './pages/VideoRepresentation';
 import EvaluationPage from './pages/EvaluationPage';
+import AlumniDetailPage from './pages/AlumniDetailPage';
 import './index.css';
 import Header from './pages/Header'; // Import the Header component
 import 'normalize.css';
@@ -50,6 +51,7 @@ const App = () => {
         <Route path="/blog" element={<BlogRepresentation updateSequence={updateSequence}/>} />
         <Route path="/video" element={<VideoRepresentation updateSequence={updateSequence}/>} />
         <Route path="/evaluation" element={<EvaluationPage updateSequence={updateSequence}/>} />
+        <Route path="/alumni/:id" element={<AlumniDetailPage />} />
         {/* Redirect to the first page if an unknown route is accessed */}
         <Route path="*" element={<TermsAcceptance />} />
       </Routes>

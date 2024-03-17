@@ -41,8 +41,8 @@ const InitialRepresentations = () => {// At the top of your component
     const goToEvaluation = () => navigate('/evaluation');
 
     return (
-        <div className="container mx-auto p-4 relative ">
-            <h1 className="text-2xl font-bold mb-4">Initial Representations</h1>
+        <div className="container mx-auto p-4 relative  ">
+            <h1 className="text-2xl font-bold mb-4 align-center">Initial Representations</h1>
             <div className="grid grid-cols-2 gap-4 flex justify-center items-center">
             {randomRepresentations.map(rep => (
                 <div key={rep.id} className="relative group">
@@ -55,7 +55,7 @@ const InitialRepresentations = () => {// At the top of your component
                             setTooltipVisible(false);
                         }}
                         disabled={visited.includes(rep.name)}
-                        className={`text-white z-10 relative border p-4 cursor-pointer hover:border-blue-500 ${visited.includes(rep.name) ? 'opacity-50 cursor-not-allowed' : ''}`}
+                        className={`text-red bg-gray-500 w-60 z-10 relative border p-4 cursor-pointer hover:border-blue-500 ${visited.includes(rep.name) ? 'opacity-50 cursor-not-allowed' : ''}`}
                         onClick={() => handleSelection(rep.route, rep.name)}
                         title={`Go to ${rep.name}`}>
                         {rep.name}

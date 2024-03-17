@@ -18,8 +18,6 @@
   overflow: auto; /* Add scrollbars if content overflows */
 }
 
-
-
 a {
   font-weight: 500;
   color: #646cff;
@@ -30,7 +28,6 @@ a:hover {
 }
 
 body {
-  margin: 0;
   display: flex;
   place-items: center;
   flex-direction: column;
@@ -38,7 +35,9 @@ body {
   background-color: #b2dcec;
   position: relative;
   min-width: 320px;
-  min-height: 100vh;
+  height: 100%;
+  margin: 0;
+  /*overflow: hidden; /* Prevent scrolling */
 }
 
 h1 {

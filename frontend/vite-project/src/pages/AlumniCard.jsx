@@ -1,10 +1,17 @@
 import React from 'react';
+import { useNavigate } from 'react-router-dom';
 
 const AlumniCard = ({ alumni }) => {
     const fullName = `${alumni.firstName} ${alumni.lastName}`;
 
+    const navigate = useNavigate();
+
+    const handleAlumniClick = () => {
+        navigate('/alumni/' + alumni.id, { state: { alumni } });
+    };
+
     return (
-        <div className="max-w-sm rounded overflow-hidden shadow-lg bg-white">
+        <div className="w-100 h-100 rounded overflow-hidden shadow-lg bg-white" onClick={handleAlumniClick}>
             
             <div className="px-6 py-4">
                 <div className="font-bold text-xl mb-2">{fullName}</div>
